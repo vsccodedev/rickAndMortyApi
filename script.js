@@ -18,6 +18,7 @@ form.addEventListener("submit", async (e) => {
   const url = `https://rickandmortyapi.com/api/character/${id}`;
 
   try {
+    // Validação erro
     const res = await fetch(url);
         if(!res.ok) {
             throw new Error("Personagem não encontrado!");
